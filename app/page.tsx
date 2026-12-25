@@ -63,6 +63,7 @@ const page = () => {
             font="bold 30px Montserrat"
             scrollSpeed={0.5}
             itemScale={1}
+            //autoplayInterval={2000} // milliseconds between moves, 0 turns it off
           />
         </div>
       </section>
@@ -219,7 +220,22 @@ const page = () => {
                 </ul>
               </div>
               <div className="project-media">
-                {/* Add this project's two <Image /> tags here */}
+                <iframe
+                    src="https://drive.google.com/file/d/1rKskIIR1X-ROvcDwCxpq0xoHJuMi-ry6/preview"
+                    title="Autonomous Mobile Robot demo video"
+                    className="w-full aspect-video rounded-lg"
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  />
+                  <Image
+                    src="/images/cse325robot-v2.png"
+                    alt="autonomous robot"
+                    width={3023}
+                    height={2608}
+                    className="w-3/4 h-auto"
+                  />
               </div>
             </div>
           </details>
@@ -231,7 +247,7 @@ const page = () => {
             <div className="project-content">
               <div className="project-text">
                 <p>
-                  I am building a full-stack online store for LKConnections, a laptop retailer. My work covers the whole platform, from the database and API to the storefront customers see.
+                  I am building a full-stack online store for LKConnections, a laptop retailer. My work covers the whole platform, from the database and API to the storefront customers see. There are still a lot to work on for this project.
                 </p>
                 <ul>
                   <li>
@@ -246,7 +262,13 @@ const page = () => {
                 </ul>
               </div>
               <div className="project-media">
-                {/* Add this project's two <Image /> tags here */}
+              <Image
+                    src="/images/lk-connections-website.png"
+                    alt="autonomous robot"
+                    width={3023}
+                    height={2608}
+                    className="w-full h-auto"
+                  />
               </div>
             </div>
           </details>
@@ -257,7 +279,7 @@ const page = () => {
       </section>
 
 
-      <section className="items-center justify-center py-2 px-4 bg-dark mt-20">
+      <section className="items-center justify-center py-2 px-4 bg-dark mt-10">
         <div className="text-center text-white py-8 px-4">
           <h1 className="font-bold mb-8">Resume</h1>
           <p className="text-lg mb-8 text-center">
