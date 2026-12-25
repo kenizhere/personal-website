@@ -70,17 +70,16 @@ const page = () => {
       <section className="items-center justify-start py-2 px-4 bg-dark">
         <div className="w-full text-center text-white py-8 px-4">
           <h1 className="font-bold mb-20">Projects</h1>
-          <details className="group border-b border-white/20 text-left">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-6 hover:text-blue-400 [&::-webkit-details-marker]:hidden">
-              <h2 className="text-2xl md:text-3xl font-bold">Spain Beach Cleanup Robot</h2>
-              <span aria-hidden="true" className="text-2xl transition-transform group-open:rotate-180">▾</span>
+          <details className="project">
+            <summary>
+              <h2>Spain Beach Cleanup Robot</h2>
             </summary>
-            <div className="flex flex-col gap-12 md:flex-row justify-between items-start pt-2 pb-10">
-              <div className="w-full md:flex-1 text-left">
-                <p className="text-lg">
+            <div className="project-content">
+              <div className="project-text">
+                <p>
                   I am the electrical team&apos;s design lead of Spain Beach Cleanup Robot, a team working with faculty at the Universitat Politècnica de Catalunya (UPC) in Barcelona to build an autonomous beach-cleanup robot. As design lead, I also develop the robot's navigation and control software.
                 </p>
-                <ul className="list-['-_'] mt-5 pl-6 space-y-4 text-lg">
+                <ul>
                   <li>
                     I am designing the ROS 2 motor-control layer on a Raspberry Pi to translate Nav2 velocity commands into real-time signals for our differential-drive hardware.
                   </li>
@@ -91,8 +90,8 @@ const page = () => {
                     To test safely before hitting the sand, I built a Gazebo simulation integrating a custom URDF/Xacro model, 2D LiDAR, AMCL localization, and MPPI control.
                   </li>
                 </ul>
-                <h3 className="text-xl mt-8 mb-3 font-bold">Awards & Recognition</h3>
-                <ul className="list-['-_'] pl-6 space-y-4 text-lg">
+                <h3>Awards & Recognition</h3>
+                <ul>
                   <li>
                     Won 2nd place and $1,000 at ASU&apos;s EPICS Elite competition.
                   </li>
@@ -104,7 +103,7 @@ const page = () => {
                   </li>
                 </ul>
               </div>
-              <div className="flex flex-col gap-6 w-full md:w-1/2 max-w-[550px] items-center">
+              <div className="project-media">
                 <Image
                   src="/images/prototypepic.png"
                   alt="CAD model of the beach cleanup robot prototype"
@@ -123,17 +122,16 @@ const page = () => {
             </div>
           </details>
           
-          <details className="group border-b border-white/20 text-left">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-6 hover:text-blue-400 [&::-webkit-details-marker]:hidden">
-              <h2 className="text-2xl md:text-3xl font-bold">FalseAlarm: Fact-Checking Chrome Extension</h2>
-              <span aria-hidden="true" className="text-2xl transition-transform group-open:rotate-180">▾</span>
+          <details className="project">
+            <summary>
+              <h2>FalseAlarm: Fact-Checking Chrome Extension</h2>
             </summary>
-            <div className="flex flex-col gap-12 md:flex-row justify-between items-start pt-2 pb-10">
-              <div className="w-full md:flex-1 text-left">
-                <p className="text-lg">
+            <div className="project-content">
+              <div className="project-text">
+                <p>
                   I co-developed FalseAlarm, a Chrome extension that finds questionable claims on webpages and highlights them in place with AI-generated verdicts, explanations, and source links. It won the MLH Build Your Hackathon A-Team with SpaceXSI Prize at SunHacks 2026.
                 </p>
-                <ul className="list-['-_'] mt-5 pl-6 space-y-4 text-lg">
+                <ul>
                   <li>
                     I helped build the extension in TypeScript and Node.js, using the Gemini and Grok APIs.
                   </li>
@@ -145,23 +143,37 @@ const page = () => {
                   </li>
                 </ul>
               </div>
-              <div className="flex flex-col gap-6 w-full md:w-1/2 max-w-[550px] items-center max-md:empty:hidden">
-                {/* Add this project's two <Image /> tags here */}
+              <div className="project-media">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/jmxcRcjSX-4"
+                  title="FalseAlarm demo video"
+                  className="w-full aspect-video rounded-lg"
+                  loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+                <Image
+                  src="/images/sunhackswin.jpg"
+                  alt="picture after receiving prize at Sunhacks"
+                  width={1600}
+                  height={1200}
+                  className="w-3/4 h-auto"
+                />
               </div>
             </div>
           </details>
 
-          <details className="group border-b border-white/20 text-left">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-6 hover:text-blue-400 [&::-webkit-details-marker]:hidden">
-              <h2 className="text-2xl md:text-3xl font-bold">Sun Devil Rocketry: Website &amp; Flight Software GUI</h2>
-              <span aria-hidden="true" className="text-2xl transition-transform group-open:rotate-180">▾</span>
+          <details className="project">
+            <summary>
+              <h2>Sun Devil Rocketry: Website &amp; Flight Software GUI</h2>
             </summary>
-            <div className="flex flex-col gap-12 md:flex-row justify-between items-start pt-2 pb-10">
-              <div className="w-full md:flex-1 text-left">
-                <p className="text-lg">
+            <div className="project-content">
+              <div className="project-text">
+                <p>
                   I am a software developer on the avionics team at Sun Devil Rocketry, Arizona State University&apos;s student rocketry club. My role is building the dashboard the team uses to monitor flight telemetry, along with the club&apos;s public website.
                 </p>
-                <ul className="list-['-_'] mt-5 pl-6 space-y-4 text-lg">
+                <ul>
                   <li>
                     I am contributing to a Next.js and TypeScript telemetry dashboard that connects to flight boards over serial and streams live sensor data using Server-Sent Events and Axios APIs.
                   </li>
@@ -173,23 +185,28 @@ const page = () => {
                   </li>
                 </ul>
               </div>
-              <div className="flex flex-col gap-6 w-full md:w-1/2 max-w-[550px] items-center max-md:empty:hidden">
-                {/* Add this project's two <Image /> tags here */}
+              <div className="project-media">
+                <Image
+                    src="/images/sdrdashboard.png"
+                    alt="SDR Dashboard"
+                    width={1600}
+                    height={1200}
+                    className="w-full h-auto"
+                  />
               </div>
             </div>
           </details>
 
-          <details className="group border-b border-white/20 text-left">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-6 hover:text-blue-400 [&::-webkit-details-marker]:hidden">
-              <h2 className="text-2xl md:text-3xl font-bold">Autonomous Mobile Robot</h2>
-              <span aria-hidden="true" className="text-2xl transition-transform group-open:rotate-180">▾</span>
+          <details className="project">
+            <summary>
+              <h2>Autonomous Mobile Robot</h2>
             </summary>
-            <div className="flex flex-col gap-12 md:flex-row justify-between items-start pt-2 pb-10">
-              <div className="w-full md:flex-1 text-left">
-                <p className="text-lg">
+            <div className="project-content">
+              <div className="project-text">
+                <p>
                   For a class project, I programmed a two-wheel robot to drive itself through a maze and find its way to a chosen destination. I wrote the software in C on a Raspberry Pi Pico 2, integrating motor drivers, encoders, and ultrasonic, line, and color sensors.
                 </p>
-                <ul className="list-['-_'] mt-5 pl-6 space-y-4 text-lg">
+                <ul>
                   <li>
                     I implemented PID speed control for each motor, using interrupt-driven encoder feedback to adjust PWM and keep the speed consistent across different surfaces.
                   </li>
@@ -201,23 +218,22 @@ const page = () => {
                   </li>
                 </ul>
               </div>
-              <div className="flex flex-col gap-6 w-full md:w-1/2 max-w-[550px] items-center max-md:empty:hidden">
+              <div className="project-media">
                 {/* Add this project's two <Image /> tags here */}
               </div>
             </div>
           </details>
 
-          <details className="group border-b border-white/20 text-left">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-6 hover:text-blue-400 [&::-webkit-details-marker]:hidden">
-              <h2 className="text-2xl md:text-3xl font-bold">LKConnections: Full-Stack E-Commerce Platform</h2>
-              <span aria-hidden="true" className="text-2xl transition-transform group-open:rotate-180">▾</span>
+          <details className="project">
+            <summary>
+              <h2>LKConnections: Full-Stack E-Commerce Platform</h2>
             </summary>
-            <div className="flex flex-col gap-12 md:flex-row justify-between items-start pt-2 pb-10">
-              <div className="w-full md:flex-1 text-left">
-                <p className="text-lg">
+            <div className="project-content">
+              <div className="project-text">
+                <p>
                   I am building a full-stack online store for LKConnections, a laptop retailer. My work covers the whole platform, from the database and API to the storefront customers see.
                 </p>
-                <ul className="list-['-_'] mt-5 pl-6 space-y-4 text-lg">
+                <ul>
                   <li>
                     I am developing the listing, user, and order flows with Next.js API routes, MongoDB, and typed Mongoose data models.
                   </li>
@@ -229,7 +245,7 @@ const page = () => {
                   </li>
                 </ul>
               </div>
-              <div className="flex flex-col gap-6 w-full md:w-1/2 max-w-[550px] items-center max-md:empty:hidden">
+              <div className="project-media">
                 {/* Add this project's two <Image /> tags here */}
               </div>
             </div>

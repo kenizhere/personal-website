@@ -69,6 +69,51 @@
   }
 }
 
+/* Project dropdowns */
+@layer components {
+  .project {
+    @apply border-b border-white/20 text-left;
+  }
+  .project summary {
+    @apply flex cursor-pointer list-none items-center justify-between gap-4 py-6 hover:text-blue-400;
+  }
+  .project summary::-webkit-details-marker {
+    display: none;
+  }
+  /* Arrow that flips when the project is open */
+  .project summary::after {
+    content: "\25BE";
+    @apply text-2xl transition-transform;
+  }
+  .project[open] summary::after {
+    @apply rotate-180;
+  }
+  .project h2 {
+    @apply text-2xl md:text-3xl font-bold;
+  }
+
+  /* Text on the left, pictures or video on the right */
+  .project-content {
+    @apply flex flex-col md:flex-row justify-between items-start gap-12 pt-2 pb-10;
+  }
+  .project-text {
+    @apply w-full md:flex-1 text-lg;
+  }
+  .project-text h3 {
+    @apply text-xl mt-8 mb-3 font-bold;
+  }
+  .project-text ul {
+    list-style-type: "- ";
+    @apply mt-5 pl-6 space-y-4;
+  }
+  .project-text h3 + ul {
+    @apply mt-0;
+  }
+  .project-media {
+    @apply flex flex-col items-center gap-6 w-full md:w-1/2 max-w-[550px] max-md:empty:hidden;
+  }
+}
+
 @media (max-width: 767px) {
   .hide-on-mobile {
     display: none !important;
