@@ -8,6 +8,7 @@ import 'react-pdf/dist/Page/TextLayer.css';
 import 'react-pdf/dist/Page/AnnotationLayer.css';
 import React from 'react'
 import ViewPDFWrapper from "@/components/ViewPDFWrapper";
+import ResumeDownloadBtn2 from "@/components/ResumeDownloadBtn2";
 
 
 
@@ -68,7 +69,7 @@ const page = () => {
         </div>
       </section>
 
-      <section className="items-center justify-start py-2 px-4 bg-dark">
+      <section className="items-center justify-start py-2 px-4 bg-dark min-h-0">
         <div className="w-full text-center text-white py-8 px-4">
           <h1 className="font-bold mb-20">Projects</h1>
           <details className="project">
@@ -279,16 +280,21 @@ const page = () => {
       </section>
 
 
-      <section className="items-center justify-center py-2 px-4 bg-dark mt-10">
+      <section className="items-center justify-start py-2 px-4 bg-dark mt-0 mb-20">
         <div className="text-center text-white py-8 px-4">
           <h1 className="font-bold mb-8">Resume</h1>
           <p className="text-lg mb-8 text-center">
             Here is my resume, detailing my experience and skills.
           </p>
-          <ResumeDownloadBtn />
+          <div className="space-x-12">
+            <ResumeDownloadBtn />
+            <ResumeDownloadBtn2 />
+          </div>
+          
         </div>
-        <div className="mt-8 hide-on-mobile">
-          <ViewPDFWrapper filePath="/files/Duc Duy Lam (Ken) Duong_Resume (final).pdf"/>
+        <div className="flex gap-5 mt-8 hide-on-mobile">
+          <ViewPDFWrapper filePath="/files/Duc Duy Lam (Ken) Duong_Resume (Robotics).pdf"/>
+          <ViewPDFWrapper filePath="/files/Duc Duy Lam (Ken) Duong_Resume (Software).pdf"/>
         </div>
       </section>
     </main>
